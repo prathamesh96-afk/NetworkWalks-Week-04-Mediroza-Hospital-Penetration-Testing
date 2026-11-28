@@ -118,7 +118,7 @@ The practical helped me understand document protection mechanisms and the import
 
 #### 4. Hash Calculator
 
-![Hash Calculator](Screenshots/Hash_Calculator.png)
+![Hash Calculator](Screenshots/Hash%20Calculator.png)
 
 #### 5. Password Crack – John the Ripper
 
